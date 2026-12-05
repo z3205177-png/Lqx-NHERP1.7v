@@ -1,17 +1,17 @@
 {
-  "version": "erp-20261025-v1",
-  "registered_at": "2026-10-25",
+  "version": "erp-20261031-v1",
+  "registered_at": "2026-10-31",
   "update_policy": "only_on_explicit_user_request",
   "erp": {
     "combo": {
       "path": "data/组合装.csv",
-      "sha256": "899415c19a4a6aa1dccf312fb0658762940ddafbacec44e4dfc24d35ed73febc",
-      "rows": 3194
+      "sha256": "4283a0dac9e120e78a6a122599a77f76b9f092b0e69f91d4baae305cf1e73291",
+      "rows": 3199
     },
     "single": {
       "path": "data/单品.csv",
-      "sha256": "33b440b1749e137517e3526be45b6149403d9aa6e990c00467f05256a2af223b",
-      "rows": 2750
+      "sha256": "e310379c44e91ae280ca569da6ff28b96ed90909c86a9a7161e940ef775f872a",
+      "rows": 2755
     }
   },
   "historical_platform_samples": [
@@ -29,5 +29,29 @@
     }
   ],
   "confirmed_rules": "config/platform_aliases.json",
-  "confirmed_sku_mappings": "config/confirmed_mappings.json"
+  "confirmed_sku_mappings": "config/confirmed_mappings.json",
+  "updates": [
+    {
+      "version": "erp-20261029-v1",
+      "registered_at": "2026-10-29",
+      "previous_version": "erp-20261025-v1",
+      "combo_rows": 3199,
+      "single_rows": 2752,
+      "added_codes": 7,
+      "changed_codes": 1,
+      "removed_codes": 0,
+      "broken_confirmations": 0
+    },
+    {
+      "version": "erp-20261031-v1",
+      "registered_at": "2026-10-31",
+      "previous_version": "erp-20261029-v1",
+      "combo_rows": 3199,
+      "single_rows": 2755,
+      "added_codes": 3,
+      "changed_codes": 0,
+      "removed_codes": 0,
+      "broken_confirmations": 0
+    }
+  ]
 }
